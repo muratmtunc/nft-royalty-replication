@@ -31,8 +31,6 @@
 * Set global options
 clear all
 set more off
-set matsize 5000
-capture log close
 
 * Uncomment and modify path as needed:
 * cd "YOUR_DATA_PATH_HERE"

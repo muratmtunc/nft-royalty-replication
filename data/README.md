@@ -18,13 +18,3 @@ This directory contains the datasets used in the replication.
 | `table_12.dta` | Long-term revenue | Royalty commissions over time |
 | `table_13_*` | Mechanism tests | Creator confidence proxies |
 | `table_14.dta` | Tax effect test | Resale intention indicators |
-
-## Data Source
-
-- **Collection Period**: May 2020 - May 2023
-
-## File Sizes
-
-Note: Some files are large (>100MB). If stored with Git LFS, use:
-```bash
-git lfs pull
