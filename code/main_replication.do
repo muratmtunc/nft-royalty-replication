@@ -136,14 +136,10 @@ eststo model1
 xtlogit listing_is_successful ln_royalty log_price gif , fe
 eststo model2
 
-* Same models but report odds ratios instead of coefficients
-xtlogit listing_is_successful ln_royalty log_price, fe or
-eststo model3
-
-xtlogit listing_is_successful ln_royalty log_price gif , fe or
-eststo model4
-
+* Report coefficients for columns (1) and (2)
 esttab, se stats(N) b(%9.3g) se(%9.3g) star(* .10 ** .05 *** .01) noconstant
+* Report odds ratios for columns (3) and (4)
+esttab, eform se stats(N) b(%9.3g) se(%9.3g) star(* .10 ** .05 *** .01) noconstant
 *****************************************************************************
 
 *                         TABLE 7 - REPLICATION                 *
