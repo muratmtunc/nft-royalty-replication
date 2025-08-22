@@ -2,29 +2,28 @@
 * REPLICATION CODE FOR:
 * "Resale Royalty in Non-Fungible Token Marketplaces: 
 *  Blessing or Burden for Creators and Platforms?"
-*
+
 * Authors: Murat M. Tunc, Hasan Cavusoglu, Zhiqiang (Eric) Zheng
 * Journal: Information Systems Research (2024)
 * DOI: https://doi.org/10.1287/isre.2023.0035
-*
+
 * This file replicates all main tables from the paper analyzing the impact
 * of resale royalties in NFT marketplaces
-*
+
 * DATA REQUIREMENTS:
 * - table_3.dta through table_14.dta (provided separately)
-*
+
 * STATA REQUIREMENTS:
 * - Stata 16.0 or higher
 * - Required packages: reghdfe, estout, ivreghdfe
 * - Install with: ssc install reghdfe; ssc install estout; ssc install ivreghdfe
-*
 
 * TABLE ORGANIZATION:
 * - Tables 3-4:  Antecedents of royalty rates (minting costs, sunk cost fallacy)
 * - Tables 5-7:  Consequences for prices and market liquidity  
 * - Tables 8-11: Robustness checks (DiD, IV, additional controls)
 * - Tables 12-14: Mechanisms (long-term revenue, overconfidence, tax effects)
-*
+
 * LAST UPDATED: 21.08.2025
 ********************************************************************************
 
