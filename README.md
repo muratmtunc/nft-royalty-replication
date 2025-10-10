@@ -5,24 +5,26 @@ This repository contains the replication package for:
 **"Resale Royalty in Non-Fungible Token Marketplaces: Blessing or Burden for Creators and Platforms?"**
 
 *Authors*: Murat M. Tunc, Hasan Cavusoglu, Zhiqiang (Eric) Zheng  
-*Journal*: Information Systems Research (2024)  
+*Journal*: Information Systems Research (2025)  
 *DOI*: [https://doi.org/10.1287/isre.2023.0035](https://doi.org/10.1287/isre.2023.0035)
 
 ## Citation
 
 BibTeX
 
-@article{tunc2024resale,
-  title={Resale royalty in non-fungible token marketplaces: Blessing or burden for creators and platforms?},
-  author={Tunc, Murat M and Cavusoglu, Hasan and Zheng, Zhiqiang},
-  journal={Information Systems Research},
-  year={2024},
-  publisher={INFORMS}
+@article{tunc2025resale,
+author = {Tunc, Murat M. and Cavusoglu, Hasan and Zheng, Zhiqiang (Eric)},
+title = {Resale Royalty in Non-Fungible Token Marketplaces: Blessing or Burden for Creators and Platforms?},
+journal = {Information Systems Research},
+volume = {36},
+number = {3},
+pages = {1543-1564},
+year = {2025}
 }
 
 APA
 
-Tunc, M. M., Cavusoglu, H., & Zheng, Z. (2024). Resale royalty in non-fungible token marketplaces: Blessing or burden for creators and platforms?. Information Systems Research.
+Tunc, M. M., Cavusoglu, H., & Zheng, Z. (2025). Resale royalty in non-fungible token marketplaces: Blessing or burden for creators and platforms? Information Systems Research, 36(3), 1543-1564.
 
 ## Abstract
 
